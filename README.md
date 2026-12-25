@@ -1,152 +1,174 @@
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0D14&height=220&section=header&text=SWAPNIL%20PAWAR&fontSize=55&fontColor=E8E6F0&animation=fadeIn&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20ENGINEER&descAlignY=62&descSize=17&descColor=B8A6F6" />
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&height=250&color=0:080B12,35:14263C,70:24516A,100:101A2C&text=SWAPNIL%20PAWAR&fontSize=55&fontColor=F4F7FB&fontAlignY=38&desc=ARTIFICIAL%20INTELLIGENCE%20ENGINEER&descSize=17&descColor=55D6E8&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&height=250\&color=0:080B12,35:14263C,70:24516A,100:101A2C\&text=SWAPNIL%20PAWAR\&fontSize=55\&fontColor=F4F7FB\&fontAlignY=38\&desc=ARTIFICIAL%20INTELLIGENCE%20ENGINEER\&descSize=17\&descColor=55D6E8\&descAlignY=58\&animation=fadeIn)" />
 
-<br/>
+\<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2500&pause=900&color=9B8AFB&center=true&vCenter=true&width=700&lines=INITIALIZING+AI+SYSTEMS...;WELCOME+TO+MY+DIGITAL+UNIVERSE;ARTIFICIAL+INTELLIGENCE+%7C+INNOVATION;BUILDING+THE+FUTURE+WITH+CODE" />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=19&duration=2800&pause=900&color=55D6E8&center=true&vCenter=true&width=750&lines=ARTIFICIAL+INTELLIGENCE+ENGINEER;DESIGNING+INTELLIGENT+SYSTEMS;EXPLORING+MACHINE+LEARNING;BUILDING+THE+FUTURE+WITH+AI](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=19\&duration=2800\&pause=900\&color=55D6E8\&center=true\&vCenter=true\&width=750\&lines=ARTIFICIAL+INTELLIGENCE+ENGINEER;DESIGNING+INTELLIGENT+SYSTEMS;EXPLORING+MACHINE+LEARNING;BUILDING+THE+FUTURE+WITH+AI)" />
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://img.shields.io/badge/IDENTITY-AI%20ENGINEER-9B8AFB?style=for-the-badge&labelColor=10121C"/>
-<img src="https://img.shields.io/badge/CLASS-DEVELOPER-C5A46D?style=for-the-badge&labelColor=10121C"/>
-<img src="https://img.shields.io/badge/MODE-INNOVATION-8BA6C9?style=for-the-badge&labelColor=10121C"/>
+\<img src="[https://img.shields.io/badge/IDENTITY-AI%20ENGINEER-55D6E8?style=for-the-badge&labelColor=101A2C](https://img.shields.io/badge/IDENTITY-AI%20ENGINEER-55D6E8?style=for-the-badge\&labelColor=101A2C)"/>
+\<img src="[https://img.shields.io/badge/DOMAIN-INTELLIGENT%20SYSTEMS-D6B878?style=for-the-badge&labelColor=101A2C](https://img.shields.io/badge/DOMAIN-INTELLIGENT%20SYSTEMS-D6B878?style=for-the-badge\&labelColor=101A2C)"/>
+\<img src="[https://img.shields.io/badge/MINDSET-INNOVATION-C7D0DC?style=for-the-badge&labelColor=101A2C](https://img.shields.io/badge/MINDSET-INNOVATION-C7D0DC?style=for-the-badge\&labelColor=101A2C)"/>
 
-<br/><br/>
+\<br/>\<br/>
 
-<img src="https://komarev.com/ghpvc/?username=swapnil-pawar&style=for-the-badge&color=7563B8&label=PROFILE+VISITORS"/>
+\<img src="[https://komarev.com/ghpvc/?username=swapnil-pawar&style=flat-square&color=24516A&label=PROFILE+VISITORS](https://komarev.com/ghpvc/?username=swapnil-pawar\&style=flat-square\&color=24516A\&label=PROFILE+VISITORS)"/>
 
-</div>
+\</div>
 
-<br/>
+\<br/>
 
-<div align="center">
+\<div align="center">
 
-# ◈ SYSTEM PROFILE ◈
+### `SYSTEM STATUS: ONLINE`
 
-**ENGINEER THE FUTURE. INTELLIGENCE BEYOND LIMITS.**
+**ENGINEERING INTELLIGENCE. SHAPING TOMORROW.**
 
-</div>
-
----
-
-## 01 / ABOUT THE ENGINEER
-
-<img align="right" width="300" src="https://media.giphy.com/media/SWoSkN6DxTszqIKEqv/giphy.gif"/>
-
-Hello! I'm **Swapnil Pawar**.
-
-An aspiring AI Engineer passionate about technology, intelligent systems and building innovative digital experiences.
-
-- Artificial Intelligence & Machine Learning
-- Exploring Generative AI
-- Software Development
-- Learning Rust & Python
-- Building real-world projects
-- Exploring next-generation technologies
-
-<br clear="right"/>
+\</div>
 
 ---
 
-## 02 / TECHNOLOGY MATRIX
+## ◈ 01 — THE ENGINEER
 
-<div align="center">
+\<img align="right" width="280" src="[https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif](https://media.giphy.com/media/f3iwJFOVOwuy7K6FFw/giphy.gif)" alt="Futuristic technology animation"/>
 
-### PROGRAMMING LANGUAGES
+Hello, I'm **Swapnil Pawar**.
 
-<img src="https://skillicons.dev/icons?i=python,rust,cpp,js&theme=dark" />
+An AI Engineer passionate about building intelligent technology, exploring emerging innovations, and turning complex ideas into practical solutions.
 
-### DEVELOPMENT ENVIRONMENT
+My interests revolve around:
 
-<img src="https://skillicons.dev/icons?i=html,css,react,nodejs,git,github,vscode&theme=dark" />
+- Artificial Intelligence
+- Machine Learning & Deep Learning
+- Generative AI & LLMs
+- Python & Rust Programming
+- Intelligent Software Systems
+- Real-world AI Applications
 
-### AI & DATA SCIENCE
-
-<img src="https://img.shields.io/badge/Artificial%20Intelligence-8B7CF6?style=for-the-badge&logo=probot&logoColor=white"/>
-<img src="https://img.shields.io/badge/Machine%20Learning-5271A5?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Generative%20AI-C5A46D?style=for-the-badge&logoColor=white"/>
-
-</div>
-
----
-
-## 03 / GITHUB ANALYTICS
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=swapnil-pawar&show_icons=true&hide_border=true&bg_color=0B0D14&title_color=B8A6F6&icon_color=C5A46D&text_color=E8E6F0&rank_icon=github"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=swapnil-pawar&layout=compact&hide_border=true&bg_color=0B0D14&title_color=B8A6F6&text_color=E8E6F0"/>
-
-<br/><br/>
-
-<img width="70%" src="https://streak-stats.demolab.com?user=swapnil-pawar&theme=transparent&hide_border=true&background=0B0D14&ring=B8A6F6&fire=C5A46D&currStreakLabel=B8A6F6&sideLabels=E8E6F0&currStreakNum=FFFFFF&sideNums=FFFFFF"/>
-
-</div>
+\<br clear="right"/>
 
 ---
 
-## 04 / CONTRIBUTION NETWORK
+## ◈ 02 — TECHNOLOGY ARMORY
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=swapnil-pawar&bg_color=0B0D14&color=B8A6F6&line=7563B8&point=C5A46D&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY"/>
+**PROGRAMMING LANGUAGES**
 
-</div>
+\<img src="[https://skillicons.dev/icons?i=python,rust,cpp,js&theme=dark](https://skillicons.dev/icons?i=python,rust,cpp,js\&theme=dark)" />
 
----
+\<br/>\<br/>
 
-## 05 / ACHIEVEMENT CENTER
+**DEVELOPMENT & TOOLS**
 
-<div align="center">
+\<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,react,nodejs,git,github,vscode\&theme=dark)" />
 
-<img src="https://github-profile-trophy.vercel.app/?username=swapnil-pawar&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&column=4"/>
+\<br/>\<br/>
 
-</div>
+**AI & INTELLIGENCE**
 
----
+\<img src="[https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-14263C?style=for-the-badge&logo=openai&logoColor=55D6E8](https://img.shields.io/badge/ARTIFICIAL%20INTELLIGENCE-14263C?style=for-the-badge\&logo=openai\&logoColor=55D6E8)"/>
+\<img src="[https://img.shields.io/badge/MACHINE%20LEARNING-14263C?style=for-the-badge&logo=scikitlearn&logoColor=55D6E8](https://img.shields.io/badge/MACHINE%20LEARNING-14263C?style=for-the-badge\&logo=scikitlearn\&logoColor=55D6E8)"/>
+\<img src="[https://img.shields.io/badge/GENERATIVE%20AI-14263C?style=for-the-badge&logoColor=D6B878](https://img.shields.io/badge/GENERATIVE%20AI-14263C?style=for-the-badge\&logoColor=D6B878)"/>
 
-## 06 / CURRENT MISSION
-
-<div align="center">
-
-| MISSION | OBJECTIVE |
-|:---|:---|
-| AI SYSTEMS | Explore Artificial Intelligence |
-| MACHINE LEARNING | Understand intelligent models |
-| GENERATIVE AI | Explore modern AI applications |
-| PROGRAMMING | Improve Python & Rust |
-| INNOVATION | Build meaningful projects |
-
-</div>
+\</div>
 
 ---
 
-## 07 / CONNECT WITH ME
+## ◈ 03 — MISSION CONTROL
 
-<div align="center">
+\<div align="center">
 
-<a href="https://github.com/swapnil-pawar">
-<img src="https://img.shields.io/badge/GITHUB-10121C?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
+| ACTIVE DOMAIN           | CURRENT OBJECTIVE             |
+| :---------------------- | :---------------------------- |
+| ARTIFICIAL INTELLIGENCE | Exploring intelligent systems |
+| MACHINE LEARNING        | Learning model development    |
+| GENERATIVE AI           | Exploring LLM technologies    |
+| PROGRAMMING             | Improving Python & Rust       |
+| INNOVATION              | Building practical projects   |
 
-<a href="https://www.linkedin.com/">
-<img src="https://img.shields.io/badge/LINKEDIN-10121C?style=for-the-badge&logo=linkedin&logoColor=8BA6C9"/>
-</a>
+\</div>
 
-</div>
+---
 
-<br/>
+## ◈ 04 — GITHUB PERFORMANCE
 
-<div align="center">
+\<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=C5A46D&center=true&vCenter=true&width=600&lines=THINK+BEYOND+LIMITS.;BUILD+WITHOUT+BOUNDARIES.;THE+FUTURE+IS+INTELLIGENT."/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=swapnil-pawar&show_icons=true&hide_border=true&bg_color=0B1120&title_color=55D6E8&icon_color=D6B878&text_color=C7D0DC&rank_icon=github](https://github-readme-stats.vercel.app/api?username=swapnil-pawar\&show_icons=true\&hide_border=true\&bg_color=0B1120\&title_color=55D6E8\&icon_color=D6B878\&text_color=C7D0DC\&rank_icon=github)"/>
 
-<br/><br/>
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=swapnil-pawar&layout=compact&hide_border=true&bg_color=0B1120&title_color=55D6E8&text_color=C7D0DC](https://github-readme-stats.vercel.app/api/top-langs/?username=swapnil-pawar\&layout=compact\&hide_border=true\&bg_color=0B1120\&title_color=55D6E8\&text_color=C7D0DC)"/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8BA6C9,50:35265C,100:0B0D14&height=120&section=footer"/>
+\<br/>\<br/>
 
-**NEXUS AI SYSTEM — END OF TRANSMISSION**
+\<img width="75%" src="[https://streak-stats.demolab.com?user=swapnil-pawar&hide_border=true&background=0B1120&ring=55D6E8&fire=D6B878&currStreakLabel=55D6E8&sideLabels=C7D0DC&currStreakNum=F4F7FB&sideNums=F4F7FB&dates=8995A7](https://streak-stats.demolab.com?user=swapnil-pawar\&hide_border=true\&background=0B1120\&ring=55D6E8\&fire=D6B878\&currStreakLabel=55D6E8\&sideLabels=C7D0DC\&currStreakNum=F4F7FB\&sideNums=F4F7FB\&dates=8995A7)"/>
 
-</div>
+\</div>
+
+---
+
+## ◈ 05 — CONTRIBUTION NETWORK
+
+\<div align="center">
+
+\<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=swapnil-pawar&bg_color=0B1120&color=55D6E8&line=367D99&point=D6B878&area=true&hide_border=true&custom_title=DEVELOPMENT%20ACTIVITY](https://github-readme-activity-graph.vercel.app/graph?username=swapnil-pawar\&bg_color=0B1120\&color=55D6E8\&line=367D99\&point=D6B878\&area=true\&hide_border=true\&custom_title=DEVELOPMENT%20ACTIVITY)"/>
+
+\<br/>\<br/>
+
+\<img src="[https://raw.githubusercontent.com/swapnil-pawar/swapnil-pawar/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/swapnil-pawar/swapnil-pawar/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated contribution snake"/>
+
+\</div>
+
+---
+
+## ◈ 06 — FEATURED PROJECTS
+
+\<div align="center">
+
+\<a href="[https://github.com/swapnil-pawar?tab=repositories](https://github.com/swapnil-pawar?tab=repositories)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-14263C?style=for-the-badge&logo=github&logoColor=55D6E8](https://img.shields.io/badge/EXPLORE%20MY%20REPOSITORIES-14263C?style=for-the-badge\&logo=github\&logoColor=55D6E8)"/>
+\</a>
+
+\<br/>\<br/>
+
+**Ideas become experiments. Experiments become innovation.**
+
+\</div>
+
+---
+
+## ◈ 07 — ACHIEVEMENT SYSTEM
+
+\<div align="center">
+
+\<img src="[https://github-profile-trophy.vercel.app/?username=swapnil-pawar&theme=onestar&no-frame=true&no-bg=true&margin-w=10&column=4](https://github-profile-trophy.vercel.app/?username=swapnil-pawar\&theme=onestar\&no-frame=true\&no-bg=true\&margin-w=10\&column=4)"/>
+
+\</div>
+
+---
+
+## ◈ 08 — CONNECT WITH ME
+
+\<div align="center">
+
+\<a href="[https://github.com/swapnil-pawar](https://github.com/swapnil-pawar)"> \<img src="[https://img.shields.io/badge/GITHUB-101A2C?style=for-the-badge&logo=github&logoColor=FFFFFF](https://img.shields.io/badge/GITHUB-101A2C?style=for-the-badge\&logo=github\&logoColor=FFFFFF)"/> \</a>
+
+\<a href="[https://www.linkedin.com/](https://www.linkedin.com/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-101A2C?style=for-the-badge&logo=linkedin&logoColor=55D6E8](https://img.shields.io/badge/LINKEDIN-101A2C?style=for-the-badge\&logo=linkedin\&logoColor=55D6E8)"/> \</a>
+
+\</div>
+
+\<br/>
+
+\<div align="center">
+
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3000&pause=1000&color=D6B878&center=true&vCenter=true&width=650&lines=THINK+INTELLIGENTLY.;BUILD+FEARLESSLY.;INNOVATE+CONTINUOUSLY](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=17\&duration=3000\&pause=1000\&color=D6B878\&center=true\&vCenter=true\&width=650\&lines=THINK+INTELLIGENTLY.;BUILD+FEARLESSLY.;INNOVATE+CONTINUOUSLY)."/>
+
+\<br/>\<br/>
+
+\<img width="100%" src="[https://capsule-render.vercel.app/api?type=waving&color=0:24516A,50:14263C,100:080B12&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:24516A,50:14263C,100:080B12\&height=130\&section=footer)"/>
+
+**NEXUS AI // END OF TRANSMISSION**
+
+\</div>
