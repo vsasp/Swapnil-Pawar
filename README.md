@@ -175,6 +175,11 @@ I'm an AI Engineer passionate about technology, artificial intelligence and buil
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&duration=3000&pause=1000&color=D6B878&center=true&vCenter=true&width=650&lines=THINK+BEYOND+LIMITS;BUILD+WITHOUT+BOUNDARIES;INNOVATE+CONTINUOUSLY"/>
 
 <br/><br/>
+<h2 align="center">🐍 My GitHub Contribution Snake</h2>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/vsasp/Swapnil-Pawar/output/github-contribution-grid-snake.svg" alt="Snake animation" />
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:24516A,50:14263C,100:080B12&height=140&section=footer"/>
 
