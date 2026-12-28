@@ -1,9 +1,17 @@
 name: Generate Contribution Snake
 
 on:
+  # Run automatically every day at 00:00 UTC
   schedule:
     - cron: "0 0 * * *"
+
+  # Allow manual trigger from the Actions tab
   workflow_dispatch:
+
+  # Run on every push to the main branch
+  push:
+    branches:
+      - main
 
 permissions:
   contents: write
@@ -11,17 +19,21 @@ permissions:
 jobs:
   generate:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Generate Snake
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Snake SVGs (Light & Dark - Crimson Theme)
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: vsasp
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-snake.svg?color_snake=#FF2020&color_dots=#ebedf0,#f5c2c2,#e06c6c,#990000,#FF2020
+            dist/github-snake-dark.svg?palette=github-dark&color_snake=#FF2020&color_dots=#101010,#3d0808,#6e0a0a,#990000,#FF2020
 
-      - name: Publish Snake
+      - name: Push Snake SVGs to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
