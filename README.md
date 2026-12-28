@@ -1,186 +1,218 @@
-
+```html
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050816,35:24105A,70:006D9B,100:00E5FF&text=SWAPNIL.exe&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=THE%20NEXT%20GENERATION%20OF%20INNOVATION&descSize=14&descAlignY=58" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:700000,100:ff0000&height=250&section=header&text=SWAPNIL%20PAWAR&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=GENERATIVE%20AI%20ENGINEER%20%7C%20PYTHON%20DEVELOPER&descSize=17&descAlignY=60&animation=fadeIn"/>
 
-<img src="https://github.com/YOUR_USERNAME.png" width="145" style="border-radius:50%;" alt="Developer Profile"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=23&duration=2500&pause=1000&color=FF2020&center=true&vCenter=true&width=750&lines=GENERATIVE+AI+ENGINEER;PYTHON+DEVELOPER;MACHINE+LEARNING+ENTHUSIAST;COMPUTER+VISION+EXPLORER;BUILDING+THE+FUTURE+WITH+AI"/>
 
-# ⚡ SWAPNIL // DEVELOPER MODE
+<br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=20&duration=2500&pause=900&color=00E5FF&center=true&vCenter=true&width=750&lines=PYTHON+DEVELOPER;DATA+ANALYTICS+ENTHUSIAST;AI+ENGINEERING+%26+INNOVATION;BUILDING+INTELLIGENT+SOLUTIONS" />
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=red&label=PROFILE+VIEWS"/>
 
-**[ SYSTEM ONLINE ] • [ INNOVATION MODE ACTIVE ] • [ BUILDING THE FUTURE ]**
-
-[![GitHub](https://img.shields.io/badge/GITHUB-PLAYER_PROFILE-00E5FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
+<h3>ENGINEERING INTELLIGENCE • CREATING INNOVATION • BUILDING TOMORROW</h3>
 
 </div>
 
 ---
 
-## ◈ PLAYER PROFILE // ABOUT ME
+<h2 align="center">🔴 ABOUT ME</h2>
 
-<table>
-<tr>
-<td width="60%">
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-### 👨‍💻 DEVELOPER IDENTITY
+```python
+class SwapnilPawar:
 
-Hello! I'm **Swapnil**, a technology enthusiast working across Python Development, Data Analytics and AI Engineering.
+    def __init__(self):
+        self.name = "Swapnil Pawar"
+        self.role = "Generative AI Engineer"
+        self.education = "Sarhad College, Pune University"
+        self.sgpa = 9.27
 
-I enjoy building intelligent applications, transforming raw data into meaningful insights and exploring next-generation AI technologies.
+        self.languages = ["Python", "Rust"]
 
-- 🐍 Python Developer
-- 📊 Data Analytics
-- 🤖 AI & Generative AI
-- ⚡ Automation & Innovation
-- 🚀 Always learning and building
+        self.interests = [
+            "Artificial Intelligence",
+            "Machine Learning",
+            "Generative AI",
+            "Deep Learning",
+            "Computer Vision",
+            "Data Science"
+        ]
 
-</td>
-<td width="40%" align="center">
+        self.currently_learning = ["Rust", "Advanced AI"]
 
-<img src="https://img.shields.io/badge/STATUS-ONLINE-00E676?style=for-the-badge" />
+    def mission(self):
+        return "Building intelligent real-world solutions"
 
-<img src="https://img.shields.io/badge/CLASS-TECH_INNOVATOR-00D9FF?style=for-the-badge" />
+me = SwapnilPawar()
+```
 
-<img src="https://img.shields.io/badge/MODE-INNOVATION-8B5CF6?style=for-the-badge" />
+<br clear="right"/>
 
-</td>
-</tr>
-</table>
+---
 
-## ◈ SKILL TREE // TECHNOLOGY DOMAINS
+<h2 align="center">⚡ TECHNOLOGY ARSENAL</h2>
 
-<table>
-<tr>
-<td align="center" width="33%">
+<h3 align="center">Programming Languages</h3>
 
-### 🐍 PYTHON DEVELOPMENT
+<p align="center">
+<img src="https://skillicons.dev/icons?i=python,rust&theme=dark"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,sqlite,docker,git&perline=3" />
+<h3 align="center">Development Tools</h3>
 
-**BUILD • DEVELOP • AUTOMATE**
+<p align="center">
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux,docker&theme=dark"/>
+</p>
 
-</td>
-<td align="center" width="33%">
+<h3 align="center">Python Ecosystem</h3>
 
-### 📊 DATA ANALYTICS
+<p align="center">
+<img src="https://img.shields.io/badge/NumPy-000000?style=for-the-badge&logo=numpy&logoColor=red"/>
+<img src="https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=red"/>
+<img src="https://img.shields.io/badge/Matplotlib-000000?style=for-the-badge&logo=python&logoColor=red"/>
+<img src="https://img.shields.io/badge/Seaborn-000000?style=for-the-badge&logo=python&logoColor=red"/>
+<br/>
+<img src="https://img.shields.io/badge/Scikit_Learn-000000?style=for-the-badge&logo=scikitlearn&logoColor=red"/>
+<img src="https://img.shields.io/badge/OpenCV-000000?style=for-the-badge&logo=opencv&logoColor=red"/>
+<img src="https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=red"/>
+<img src="https://img.shields.io/badge/NiceGUI-000000?style=for-the-badge&logo=python&logoColor=red"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=python,mysql&perline=2" />
+---
 
-**CLEAN • ANALYZE • VISUALIZE**
-
-Pandas • NumPy • Matplotlib • Seaborn • BI
-
-</td>
-<td align="center" width="33%">
-
-### 🤖 AI ENGINEERING
-
-<img src="https://skillicons.dev/icons?i=python,opencv,tensorflow,pytorch&perline=2" />
-
-**LEARN • TRAIN • INNOVATE**
-
-Machine Learning • Generative AI • Computer Vision
-
-</td>
-</tr>
-</table>
-
-## ◈ TECH ARSENAL // POWERED BY TECHNOLOGY
+<h2 align="center">🧠 AREAS OF EXPERTISE</h2>
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,fastapi,react,html,css,js,sqlite,mysql,docker,git,github,vscode,opencv,tensorflow,pytorch&perline=5" />
+| DOMAIN | TECHNOLOGY |
+|:---:|:---|
+| Artificial Intelligence | Generative AI |
+| Machine Learning | Scikit-learn |
+| Deep Learning | Neural Networks |
+| Computer Vision | OpenCV |
+| Data Science | NumPy, Pandas |
+| Data Visualization | Matplotlib, Seaborn |
+| Application Development | Streamlit, NiceGUI |
+| Programming | Python, Rust |
 
 </div>
 
-## ◈ MISSION CONTROL // FEATURED PROJECTS
+---
 
-<table>
-<tr>
-<td width="50%">
-
-### 📊 ENTERPRISE SALES BI
-
-Retail sales data processing and business intelligence automation.
-
-**STACK:** Python • Pandas • NumPy • SQLite
-
-</td>
-<td width="50%">
-
-### 🤖 AI INNOVATION LAB
-
-Intelligent applications and AI-powered automation experiments.
-
-**STACK:** Python • AI • OpenCV
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🌐 FULL STACK DEVELOPMENT
-
-Modern web applications and backend API development.
-
-**STACK:** React • FastAPI • SQLite
-
-</td>
-<td width="50%">
-
-### 📈 DATA INTELLIGENCE
-
-Data cleaning, exploration and visualization projects.
-
-**STACK:** Pandas • Matplotlib • Seaborn
-
-</td>
-</tr>
-</table>
-
-## ◈ GITHUB COMMAND CENTER // LIVE STATS
+<h2 align="center">🚀 MY DEVELOPER JOURNEY</h2>
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&icon_color=8B5CF6&text_color=FFFFFF" />
+```text
+             THE ENGINEERING JOURNEY
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&bg_color=050816&title_color=00E5FF&text_color=FFFFFF" />
-
-<img width="90%" src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true&background=050816&ring=00E5FF&fire=8B5CF6&currStreakLabel=00E5FF" />
+                     PYTHON
+                        |
+                        ▼
+                  DATA SCIENCE
+                        |
+                        ▼
+               MACHINE LEARNING
+                        |
+                        ▼
+                 DEEP LEARNING
+                        |
+                        ▼
+                 GENERATIVE AI
+                        |
+                        ▼
+                      RUST
+                        |
+                        ▼
+                FUTURE INNOVATION
+```
 
 </div>
 
-## ◈ CONTRIBUTION MATRIX // SNAKE MODE 🐍
+---
+
+<h2 align="center">🔥 FEATURED PROJECTS</h2>
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
+<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories">
+<img src="https://img.shields.io/badge/EXPLORE-MY%20PROJECTS-FF2020?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-**[ CONTRIBUTION SYSTEM ACTIVE ]**
+<br/><br/>
+
+**PYTHON DEVELOPMENT • MACHINE LEARNING • GENERATIVE AI • COMPUTER VISION • RUST**
+
+Building practical applications and exploring innovative technologies.
 
 </div>
 
-## ◈ ACHIEVEMENT ZONE // DEVELOPER TROPHIES
+---
+
+<h2 align="center">📊 GITHUB ANALYTICS</h2>
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=algolia&no-frame=true&no-bg=true&margin-w=8&column=4" width="100%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=080808&title_color=FF2020&icon_color=FF2020&text_color=FFFFFF&rank_icon=github"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=080808&title_color=FF2020&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&theme=dark&hide_border=true&background=080808&ring=FF2020&fire=FF2020&currStreakLabel=FF2020"/>
 
 </div>
 
-## ◈ CONNECT // JOIN THE NETWORK
+---
+
+<h2 align="center">🐍 CONTRIBUTION SNAKE</h2>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github)](https://github.com/YOUR_USERNAME)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin)](YOUR_LINKEDIN_URL)
-
-### ⚡ EXPLORE. BUILD. INNOVATE. REPEAT.
-
-**THANK YOU FOR VISITING MY DIGITAL WORLD.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&height=130&color=0:00E5FF,50:24105A,100:050816&section=footer" width="100%"/>
+<img src="https://raw.githubusercontent.com/YOUR_GITHUB_USERNAME/YOUR_GITHUB_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 
 </div>
+
+---
+
+<h2 align="center">🎯 CURRENT FOCUS</h2>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/LEARNING-RUST-FF2020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/EXPLORING-GENERATIVE%20AI-FF2020?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/BUILDING-AI%20PROJECTS-FF2020?style=for-the-badge"/>
+
+<br/><br/>
+
+**LEARN → BUILD → EXPERIMENT → INNOVATE**
+
+</div>
+
+---
+
+<h2 align="center">🤝 CONNECT WITH ME</h2>
+
+<div align="center">
+
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<img src="https://img.shields.io/badge/GITHUB-000000?style=for-the-badge&logo=github&logoColor=FF2020"/>
+</a>
+
+<a href="https://www.linkedin.com/">
+<img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=FF2020"/>
+</a>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### 🩸 CODE WITH PASSION. BUILD WITH PURPOSE.
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0000,50:600000,100:000000&height=130&section=footer"/>
+
+</div>
+```
