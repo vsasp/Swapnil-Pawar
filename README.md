@@ -1,269 +1,282 @@
+<!-- ========================================= -->
+<!--       GOTYA - CRIMSON DEVELOPER           -->
+<!-- ========================================= -->
+
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:34D399&height=220&section=header&text=SWAPNIL%20SURYAKANT%20PAWAR&fontSize=35&fontColor=FFFFFF&fontAlignY=38&desc=Generative%20AI%20Engineer%20%7C%20Python%20Developer&descSize=16&descAlignY=58"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:080808,50:7A0019,100:FF003C&height=220&section=header&text=GOTYA&fontSize=75&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=BUILDING%20THE%20FUTURE%20WITH%20CODE&descAlignY=60&descSize=17"/>
+
+</div>
+
+<!-- HERO SECTION -->
+
+<table width="100%">
+<tr>
+<td width="60%" valign="middle">
+
+# Hey, I'm Gotya 👋
+
+### Developer | AI & ML Enthusiast
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=19&duration=3000&pause=1000&color=FF1744&center=false&vCenter=true&width=500&lines=Python+Developer;Machine+Learning+Explorer;React+Developer;Rust+Learner;Building+Real+World+Projects"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=059669&center=true&vCenter=true&width=700&lines=Generative+AI+Engineer;Python+Developer;Machine+Learning+Enthusiast;Data+Analytics+Explorer;Computer+Vision+Developer;Building+Intelligent+Applications;Currently+Learning+Rust"/>
+I love transforming ideas into real-world digital experiences.
+
+- 🔴 Exploring Artificial Intelligence.
+- 🐍 Building projects using Python.
+- ⚡ Learning Rust and system programming.
+- 🌐 Developing modern web applications.
+- 📊 Exploring Data Analytics and Machine Learning.
+- 🚀 Always learning and building something new.
 
 <br/>
 
 <a href="https://github.com/vsasp">
-<img src="https://img.shields.io/badge/GitHub-vsasp-064E3B?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-Profile-FF1744?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/swapnilpawar2006/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-FF1744?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
-</a>
-
-</div>
-
----
-
-## 👨‍💻 ABOUT ME
-
-Hello! I'm **Swapnil Suryakant Pawar**, a passionate Generative AI Engineer and Python Developer interested in building intelligent applications and exploring emerging technologies.
-
-I enjoy transforming ideas into practical solutions using Python, Machine Learning, Data Science, and Artificial Intelligence.
-
-My focus is on developing real-world applications, exploring new technologies, and continuously improving my engineering skills.
-
-- 🤖 Exploring Generative AI and AI-powered applications.
-- 🐍 Developing applications using Python.
-- 🧠 Exploring Machine Learning algorithms.
-- 📊 Working with Data Analytics and Data Visualization.
-- 👁️ Exploring Computer Vision using OpenCV.
-- 🦀 Currently learning Rust Programming.
-- 🚀 Building practical projects and experimenting with new technologies.
-
-**My Goal:** Build intelligent solutions that solve real-world problems.
-
----
-
-## 🛠️ TECHNICAL EXPERTISE
-
-### Programming Languages
-
-<p>
-<img src="https://skillicons.dev/icons?i=python,rust"/>
-</p>
-
-### Data Science & Analytics
-
-<p>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white"/>
-</p>
-
-### Artificial Intelligence & Machine Learning
-
-<p>
-<img src="https://img.shields.io/badge/Generative_AI-087F5B?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Machine_Learning-102230?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Computer_Vision-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white"/>
-</p>
-
-### Application Development
-
-<p>
-<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"/>
-<img src="https://img.shields.io/badge/NiceGUI-087F5B?style=for-the-badge"/>
-</p>
-
-### Developer Tools
-
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,jupyter,linux"/>
-</p>
-
----
-
-## 💼 HANDS-ON TECHNICAL EXPERIENCE
-
-### 01. Python Development
-
-- Developing Python-based applications.
-- Writing reusable and structured Python code.
-- Working with data processing libraries.
-- Exploring application development frameworks.
-- Building practical automation solutions.
-
-### 02. Data Analytics & Visualization
-
-- Data cleaning and preprocessing.
-- Exploratory Data Analysis (EDA).
-- Working with NumPy and Pandas.
-- Statistical data exploration.
-- Creating charts and visualizations.
-- Extracting meaningful insights from datasets.
-
-### 03. Machine Learning
-
-- Exploring supervised learning algorithms.
-- Understanding model training and evaluation.
-- Working with Scikit-learn.
-- Experimenting with predictive models.
-- Learning practical ML workflows.
-
-### 04. Computer Vision
-
-- Exploring image processing.
-- Working with OpenCV.
-- Understanding image transformations.
-- Building computer vision experiments.
-
-### 05. AI Application Development
-
-- Exploring Generative AI.
-- Building interactive applications.
-- Experimenting with AI-powered workflows.
-- Exploring modern AI technologies.
-
-### 06. Rust Programming
-
-- Learning Rust fundamentals.
-- Exploring ownership and borrowing.
-- Understanding memory safety.
-- Building programming experiments.
-
----
-
-## 🚀 FEATURED PROJECT AREAS
-
-<div align="center">
-
-<table>
-<tr>
-<td width="50%">
-
-### 🤖 Generative AI
-Exploring intelligent applications and AI-powered solutions.
-
 </td>
-<td width="50%">
 
-### 🧠 Machine Learning
-Experimenting with predictive models and ML algorithms.
+<td width="40%" align="center">
 
-</td>
-</tr>
+<img src="./assets/profile.png" width="300" alt="Gotya Profile Photo"/>
 
-<tr>
-<td width="50%">
+<br/>
 
-### 📊 Data Analytics
-Working with datasets, EDA, and data visualization.
-
-</td>
-<td width="50%">
-
-### 👁️ Computer Vision
-Exploring image processing and computer vision.
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-### 🌐 Python Applications
-Building interactive applications using Streamlit and NiceGUI.
-
-</td>
-<td width="50%">
-
-### 🦀 Rust Development
-Learning systems programming and memory-safe development.
+<img src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-FF1744?style=for-the-badge"/>
 
 </td>
 </tr>
 </table>
 
+---
+
+<div align="center">
+
+# ABOUT ME
+
+</div>
+
+I'm a developer interested in creating innovative applications,
+exploring intelligent technologies and solving real-world problems.
+
+My journey includes web development, Python programming,
+data analytics, machine learning and exploring Rust.
+
+**My philosophy:**
+
+> Don't just learn technology. Build something meaningful with it.
+
+---
+
+<div align="center">
+
+# ⚡ TECH ARSENAL
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,rust,js,cpp&theme=dark"/>
+
+### Web Development
+
+<img src="https://skillicons.dev/icons?i=html,css,react,tailwind,vite&theme=dark"/>
+
+### AI / Machine Learning
+
+<img src="https://skillicons.dev/icons?i=opencv,sklearn&theme=dark"/>
+
+### Data Analytics
+
+<img src="https://img.shields.io/badge/NumPy-FF1744?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-FF1744?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-FF1744?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Seaborn-FF1744?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Streamlit-FF1744?style=for-the-badge&logo=streamlit&logoColor=white"/>
+
+### Tools & Platforms
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&theme=dark"/>
+
 </div>
 
 ---
 
-## 🎓 EDUCATION
-
-**Sarhad College, Pune**
-
-- University: Savitribai Phule Pune University
-- SGPA: **9.27**
-
----
-
-## 📈 GITHUB ANALYTICS
-
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vsasp&show_icons=true&theme=transparent&hide_border=true&title_color=059669&icon_color=059669&text_color=18352B&rank_icon=github"/>
+# 🚀 FEATURED PROJECTS
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vsasp&layout=compact&theme=transparent&hide_border=true&title_color=059669&text_color=18352B"/>
+</div>
+
+<table width="100%">
+<tr>
+
+<td width="50%" valign="top">
+
+## 🤖 AI & MACHINE LEARNING
+
+**Intelligent Applications**
+
+Exploring AI, machine learning and computer vision through practical projects.
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=vsasp&theme=transparent&hide_border=true&ring=059669&fire=10B981&currStreakLabel=059669"/>
+<img src="https://img.shields.io/badge/Python-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/OpenCV-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Scikit--Learn-FF1744?style=flat-square"/>
 
-</div>
-
----
-
-## 🐍 CONTRIBUTION GRAPH
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/vsasp/vsasp/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution Snake Animation"/>
-
-</div>
-
----
-
-## 📚 CURRENTLY LEARNING
-
-| Technology | Learning Focus |
-|---|---|
-| 🦀 Rust | Systems Programming |
-| 🤖 Generative AI | Intelligent Applications |
-| 🧠 Machine Learning | Model Development |
-| 📊 Data Science | Advanced Analytics |
-| 👁️ Computer Vision | Image Processing |
-
----
-
-## 🤝 CONNECT WITH ME
-
-<div align="center">
+<br/><br/>
 
 <a href="https://github.com/vsasp">
-<img src="https://img.shields.io/badge/GitHub-Follow-064E3B?style=for-the-badge&logo=github"/>
+View Projects →
+</a>
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🌐 WEB DEVELOPMENT
+
+**Modern Web Experiences**
+
+Creating responsive, interactive and visually impressive websites.
+
+<br/>
+
+<img src="https://img.shields.io/badge/React-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/JavaScript-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Tailwind-FF1744?style=flat-square"/>
+
+<br/><br/>
+
+<a href="https://github.com/vsasp">
+View Projects →
+</a>
+
+</td>
+
+</tr>
+
+<tr>
+
+<td width="50%" valign="top">
+
+## 📊 DATA ANALYTICS
+
+**Data-Driven Insights**
+
+Working with data visualization, analysis and Python libraries.
+
+<br/>
+
+<img src="https://img.shields.io/badge/Pandas-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/NumPy-FF1744?style=flat-square"/>
+<img src="https://img.shields.io/badge/Matplotlib-FF1744?style=flat-square"/>
+
+</td>
+
+<td width="50%" valign="top">
+
+## ⚙️ RUST DEVELOPMENT
+
+**Learning Systems Programming**
+
+Exploring Rust fundamentals, memory safety and performance.
+
+<br/>
+
+<img src="https://img.shields.io/badge/Rust-FF1744?style=flat-square&logo=rust&logoColor=white"/>
+<img src="https://img.shields.io/badge/Systems-FF1744?style=flat-square"/>
+
+</td>
+
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 💼 EXPERIENCE & BUILDING JOURNEY
+
+</div>
+
+| Area | Practical Work |
+|---|---|
+| Web Development | Building interactive React websites |
+| NGO Website | Working on Manuski Welfare Association website |
+| AI / ML | Exploring Python-based intelligent applications |
+| Data Analytics | Learning data processing and visualization |
+| Rust | Learning systems programming |
+| UI/UX | Experimenting with animations and modern interfaces |
+
+---
+
+<div align="center">
+
+# 📊 GITHUB STATISTICS
+
+<br/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=vsasp&show_icons=true&theme=dark&bg_color=080808&title_color=FF1744&icon_color=FF1744&text_color=FFFFFF&border_color=FF1744&hide_border=false"/>
+
+<img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=vsasp&theme=dark&background=080808&ring=FF1744&fire=FF1744&currStreakLabel=FF1744&sideLabels=FFFFFF&border=FF1744"/>
+
+<br/><br/>
+
+<img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vsasp&layout=compact&theme=dark&bg_color=080808&title_color=FF1744&text_color=FFFFFF&border_color=FF1744"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 🐍 CONTRIBUTION SNAKE
+
+<br/>
+
+<img src="https://raw.githubusercontent.com/vsasp/vsasp/output/github-snake.svg" width="100%" alt="Red GitHub Contribution Snake"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 🎯 CURRENTLY LEARNING
+
+<img src="https://img.shields.io/badge/Rust-Systems%20Programming-FF1744?style=for-the-badge&logo=rust&logoColor=white"/>
+
+<img src="https://img.shields.io/badge/Generative%20AI-Exploring-FF1744?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Machine%20Learning-Building-FF1744?style=for-the-badge"/>
+
+</div>
+
+---
+
+<div align="center">
+
+# 🤝 CONNECT WITH ME
+
+<a href="https://github.com/vsasp">
+<img src="https://img.shields.io/badge/GitHub-FF1744?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 <a href="https://www.linkedin.com/in/swapnilpawar2006/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-FF1744?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="https://www.instagram.com/">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
+<br/><br/>
 
-</div>
+### BUILD • LEARN • EXPLORE • REPEAT
 
----
-
-<div align="center">
-
-### 💡 BUILD • LEARN • INNOVATE
-
-**Turning Ideas Into Intelligent Solutions.**
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:064E3B,50:059669,100:34D399&height=120&section=footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF003C,50:7A0019,100:080808&height=120&section=footer"/>
 
 </div>
